@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SOLUCIONES LUJAN S.R.L.</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #8B0000;
+            color: #fff;
+        }
+
+        /* FIXED NAVIGATION — исправлено */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 90px; /* фиксированная высота */
+            background: rgba(0,0,0,0.65);
+            padding: 0 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center; /* выравнивание по центру */
+            z-index: 999;
+            box-sizing: border-box;
+        }
+
+        nav a {
+            color: #fff;
+            margin-left: 25px;
+            text-decoration: none;
+            font-size: 1.6rem;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        section {
+            width: 100%;
+            min-height: 100vh;
+            padding: 120px 10% 80px 10%; /* +120px чтобы не залезало под меню */
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        h1, h2, h3, p {
+            font-size: 2rem;
+            line-height: 1.4;
+        }
+        h1 { font-size: 4rem; }
+        h2 { font-size: 3rem; margin-bottom: 30px; }
+        h3 { font-size: 2.5rem; margin-bottom: 20px; }
+        p { font-size: 1.8rem; }
+
+        /* HERO */
+        .hero {
+            background: url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1650&q=80') center/cover no-repeat;
+            position: relative;
+        }
+        .hero::after {
+            content: "";
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(0,0,0,0.6);
+        }
+        .hero-content {
+            position: relative;
+            z-index: 10;
+        }
+
+        .btn {
+            margin-top: 30px;
+            padding: 20px 40px;
+            background: #ff0000;
+            color: white;
+            font-size: 2rem;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        .three-columns, .two-columns {
+            display: grid;
+            gap: 40px;
+        }
+        .three-columns { grid-template-columns: repeat(3, 1fr); }
+        .two-columns { grid-template-columns: repeat(2, 1fr); }
+
+        /* CONTACT BLOCK */
+        .contact-block {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+        img {
+            width: 100%;
+            border-radius: 15px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 20px;
+            margin-bottom: 20px;
+            font-size: 1.6rem;
+            border: none;
+            border-radius: 10px;
+        }
+        button {
+            padding: 20px 40px;
+            font-size: 2rem;
+            border: none;
+            background: #ff0000;
+            color: #fff;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div style="font-size:2rem; font-weight:bold;">SOLUCIONES LUJAN S.R.L.</div>
+    <div style="display:flex; align-items:center;">
+        <a href="#inicio">Inicio</a>
+        <a href="#sobre">Sobre Nosotros</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#ventajas">Ventajas</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#formulario">Formulario</a>
+        <a href="#contacto">Contacto</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+    <div class="hero-content">
+        <h1>SOLUCIONES LUJAN S.R.L.</h1>
+        <p style="max-width: 70%;">
+            Empresa especializada en consultoría empresarial, gestión de eventos y soluciones publicitarias, 
+            con un enfoque integral en el desarrollo, administración y concesión de espacios para actividades culturales. 
+            Transformamos ideas en experiencias y proyectos de alto impacto.
+        </p>
+        <a href="#contacto" class="btn">Contactos</a>
+    </div>
+</section>
+
+<!-- SOBRE NOSOTROS -->
+<section id="sobre">
+    <h2>Quiénes Somos</h2>
+    <p>
+        En SOLUCIONES LUJAN S.R.L. nos dedicamos a acompañar a empresas, instituciones y organizaciones en el diseño de 
+        estrategias efectivas para su crecimiento. Nuestro equipo combina experiencia en consultoría, planificación de eventos 
+        y ejecución de campañas publicitarias con la gestión profesional de espacios culturales y regionales. 
+        Buscamos potenciar cada proyecto a través de soluciones creativas, escalables y adaptadas a las necesidades reales 
+        de nuestros clientes, generando resultados sólidos y sostenibles a largo plazo.
+    </p>
+</section>
+
+<!-- SERVICIOS -->
+<section id="servicios">
+    <h2>Lo Que Ofrecemos</h2>
+    <div class="three-columns">
+        <div>
+            <h3>Consultoría Empresarial Estratégica</h3>
+            <p>
+                Brindamos asesoramientos profundos orientados a la optimización de procesos, expansión comercial 
+                y toma de decisiones clave. Cada propuesta se elabora a partir de un análisis real y medible 
+                para garantizar impacto y eficiencia.
+            </p>
+        </div>
+        <div>
+            <h3>Producción y Gestión de Eventos</h3>
+            <p>
+                Organizamos eventos corporativos, sociales y culturales desde la idea inicial hasta la ejecución. 
+                Nos encargamos de la logística, producción y coordinación para generar experiencias memorables y de alto valor.
+            </p>
+        </div>
+        <div>
+            <h3>Soluciones Publicitarias y Espacios Culturales</h3>
+            <p>
+                Administramos, desarrollamos y ofrecemos en concesión espacios para actividades culturales y comerciales. 
+                Creamos campañas publicitarias que conectan marcas con audiencias reales en entornos estratégicos.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- VENTAJAS -->
+<section id="ventajas">
+    <h2>¿Por Qué Trabajar con Nosotros?</h2>
+    <div class="three-columns">
+        <div>
+            <h3>Experiencia Multidisciplinaria</h3>
+            <p>
+                Integramos consultoría, eventos y publicidad para ofrecer soluciones completas y coherentes de principio a fin.
+            </p>
+        </div>
+        <div>
+            <h3>Gestión Profesional de Espacios</h3>
+            <p>
+                Administramos lugares culturales y comerciales con un enfoque estratégico que maximiza su valor y alcance.
+            </p>
+        </div>
+        <div>
+            <h3>Enfoque Personalizado</h3>
+            <p>
+                Cada proyecto es único: adaptamos nuestras estrategias según tus objetivos, recursos y expectativas reales.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- PROCESO -->
+<section id="proceso">
+    <h2>Nuestro Método de Trabajo</h2>
+    <div class="three-columns">
+        <div>
+            <h3>1. Análisis y Diagnóstico</h3>
+            <p>
+                Evaluamos la situación actual, las metas y el contexto para definir una línea de acción clara.
+            </p>
+        </div>
+        <div>
+            <h3>2. Diseño y Planificación</h3>
+            <p>
+                Elaboramos un plan estratégico detallado que integra consultoría, comunicación y gestión operativa.
+            </p>
+        </div>
+        <div>
+            <h3>3. Ejecución y Seguimiento</h3>
+            <p>
+                Llevamos a cabo el proyecto y realizamos seguimiento continuo para garantizar resultados óptimos.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- FORMULARIO -->
+<section id="formulario">
+    <h2>Déjanos Tu Consulta</h2>
+    <p>Estamos listos para ayudarte a impulsar tus proyectos y acompañarte en cada etapa del camino.</p>
+    <p>Completa el siguiente formulario y nuestro equipo se comunicará contigo a la brevedad.</p>
+
+    <form>
+        <input type="text" placeholder="Tu Nombre" required>
+        <input type="email" placeholder="Tu Correo" required>
+        <textarea rows="6" placeholder="Tu Mensaje"></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" style="background:#660000;">
+    <h2>Ponte en Contacto</h2>
+    <div class="contact-block">
+        <div>
+            <p>
+                Si deseas más información, propuestas comerciales o iniciar un proyecto con nosotros, 
+                puedes escribirnos directamente a nuestro correo.  
+                Estamos comprometidos en brindarte respuestas claras, rápidas y orientadas a resultados.
+            </p>
+            <p>
+                Nuestro equipo está preparado para transformar tus ideas en acciones concretas, 
+                impulsando tu crecimiento y el impacto de tus iniciativas.
+            </p>
+
+            <h3>Correo:</h3>
+            <p style="font-size:2rem;">info@solucioneslujan.pro</p>
+
+            <h3>Dirección:</h3>
+            <p style="font-size:2rem;">Moreno 4711, Caseros, Buenos Aires, 1678</p>
+        </div>
+
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=80" alt="Oficina">
+    </div>
+</section>
+
+</body>
+</html>
